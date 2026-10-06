@@ -1,0 +1,3 @@
+- Download **2026-09-15-raspios-trixie-arm64-full.img.xz** namually
+- It is not uploaded on git due to size limit of 100 MB per file.
+- Size of **2026-09-15-raspios-trixie-arm64-full.img.xz** is about 370MB.
